@@ -1,4 +1,4 @@
-hey! i'm jeevan (or jay)
+hey! i'm jeevan (or jay) ((or cover in some spaces))
 
 currently a student @ ucm, been developing software for a while now
 
