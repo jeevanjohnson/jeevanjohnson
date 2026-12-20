@@ -1,16 +1,12 @@
-## Hi there 👋
+hey! i'm jeevan (or jay)
 
-<!--
-**jeevanjohnson/jeevanjohnson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+currently a student @ ucm, been developing software for a while now
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+things i'm interested in at the moment:
+- agentic systems
+- machine learning & statistical modeling
+- developer tooling
+- computer vision
+- software for musicians and producers (digital signal processing & audio engineering)
+- rhythm game development
+- research in any of the above ^
