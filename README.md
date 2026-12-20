@@ -7,6 +7,6 @@ things i'm interested in at the moment:
 - machine learning & statistical modeling
 - developer tooling
 - computer vision
-- software for musicians and producers (digital signal processing & audio engineering)
+- software for music producers (digital signal processing & audio engineering)
 - rhythm game development
 - research in any of the above ^
